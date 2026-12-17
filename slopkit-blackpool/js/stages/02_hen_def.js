@@ -37,7 +37,7 @@
   var CH = 0x10000;
   var PROFILES = {
     goldhen: {
-      url: "payload.bin",
+      url: "../goldhen.bin",
       bytes: 324984,
       entry: 0x16ab,
       chunks: 5,

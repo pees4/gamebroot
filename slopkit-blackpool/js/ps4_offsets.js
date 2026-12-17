@@ -36,11 +36,11 @@ export const REQUIRED_KEYS = [
    a duplicate GoldHEN, and the extra ~0.85 MB bought nothing.
 
    js/jb.js and js/afterglow.js both take their paths from here. */
-export const GOLDHEN_BIN = "payload.bin";
-export const GOLDHEN_1402_BIN = "payload.bin";
-export const GOLDHEN_1404_BIN = "payload.bin";
-export const HEN_BIN = "payload.bin";
-export const HEN_1404_BIN = "payload.bin";
+export const GOLDHEN_BIN = "../goldhen.bin";
+export const GOLDHEN_1402_BIN = "../goldhen.bin";
+export const GOLDHEN_1404_BIN = "../goldhen.bin";
+export const HEN_BIN = "../goldhen.bin";
+export const HEN_1404_BIN = "../goldhen.bin";
 
 export const OPTIONAL_KEYS = [
   "k_stubs",
@@ -452,7 +452,7 @@ PS4["13.50"] = {
   k_prison0: 0x1a5c0c0,
   k_rootvnode: 0x2136e90,
   kpatch: "1350.bin",
-  payload: "./payload.bin",
+  payload: "../goldhen.bin",
 };
 
 PS4["13.52"] = Object.assign({}, PS4["13.50"], {
@@ -474,7 +474,7 @@ PS4["13.52"] = Object.assign({}, PS4["13.50"], {
   k_kl_lock: 0xe6c60,
   k_evf_cv: 0x785228,
   kpatch: "1352.bin",
-  payload: "./goldhen.bin",
+  payload: "../goldhen.bin",
   fw_status:
     "state=663-LIVE-on-hardware shares=13.50 (webkit+libkernel) " +
     "kernel_rvas=MEASURED-from-kernel_1352.elf (kdump5 tier1 36MB pass=39/0, " +
@@ -597,7 +597,7 @@ PS4["14.04"] = {
     "state=14.04-hen (saudid0s/1404hen) shares=14.00-userland " +
     "webkit=byte-identical-to-13.50/14.00/14.02 " +
     "kernel=afunix+01_fire_bh (js/chain_afunix.js + js/stages/) " +
-    "payload=goldhen_1404.bin|hen_1404.bin",
+    "payload=../goldhen.bin|hen_1404.bin",
   wk_expm1_builtin: 0x2586880,
   wk_JSFunction_m_function: 0x28,
   wk_POP_RDI_RET: 0x5c480,
@@ -662,7 +662,7 @@ PS4["13.02"] = Object.assign({}, PS4["13.00"], {
   k_prison0: 0x1a5c0c0,
   k_rootvnode: 0x2136e90,
   kpatch: "1302.bin",
-  payload: "./payload.bin",
+  payload: "./goldhen.bin",
   fw_status:
     "state=663-JB+KPATCH-PROVEN-on-hw-pass=51 shares=13.00 (webkit+libkernel, PRIMITIVE-OK) " +
     "kernel_rvas=MEASURED-from-kernel_1302.elf (16/16 GO) same-kernel-as=13.04 " +
@@ -688,7 +688,7 @@ PS4["13.04"] = Object.assign({}, PS4["13.00"], {
   k_prison0: 0x1a5c0c0,
   k_rootvnode: 0x2136e90,
   kpatch: "1302.bin",
-  payload: "./payload.bin",
+  payload: "./goldhen.bin",
   fw_status:
     "state=663-JB+KPATCH-via-13.02(pass=51) shares=13.00 (webkit+libkernel, PRIMITIVE-OK) " +
     "kernel_rvas=SAME-KERNEL-AS-13.02 (measured from kernel_1302.elf, 16/16 GO) " +
@@ -752,7 +752,7 @@ export function offsetsFor(uaString) {
   if (off && window.selectedPayload) {
       // By checking window.selectedPayload from load.html, 
       // we swap the file path dynamically.
-      off.payload = "payload.bin";
+      off.payload = "../goldhen.bin";
   }
 
   return { key, off };

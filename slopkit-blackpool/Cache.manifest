@@ -3,7 +3,7 @@ CACHE MANIFEST
 
 CACHE:
 index.html
-payload.bin
+../goldhen.bin
 rpc_worker.js
 js/jb.js
 js/chain_afunix.js

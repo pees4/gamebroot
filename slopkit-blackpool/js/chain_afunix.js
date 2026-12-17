@@ -378,7 +378,7 @@ function makeRpc(worker) {
         let payload = null;
         try {
             if (!H1_SAFE) {
-                const prsp = await fetch("payload.bin");
+                const prsp = await fetch("../goldhen.bin");
                 if (prsp.ok) payload = new Uint8Array(await prsp.arrayBuffer());
             }
         } catch (e) {
@@ -22114,7 +22114,7 @@ function makeRpc(worker) {
                                     mark("PAYLOAD-SKIPPED", "reason=kpatch-incomplete");
                                 }
                                 if (!payload) {
-                                    mark("PAYLOAD-NONE", "payload.bin was not loaded");
+                                    mark("PAYLOAD-NONE", "goldhen.bin was not loaded");
                                 }
 
                                 if (payload && params.get("payload") === "0")
