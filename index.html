@@ -45,6 +45,11 @@ document.addEventListener("DOMContentLoaded", function() {
         return;
     }
 
+    if (fwNum === 14.05) {
+        window.location.replace("exlpo/index.html");
+        return;
+    }
+
     var appCache = window.applicationCache;
     var isUncached = !appCache || appCache.status === 0 || appCache.status === appCache.UNCACHED;
 
