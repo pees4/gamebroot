@@ -46,8 +46,14 @@ h1 {
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
     font-weight: normal;
     letter-spacing: 0;
-    font-size: 25px;
+    font-size: 38px;
     color: white;
+}
+
+h1.credits-line {
+    font-size: 20px;
+    font-weight: normal;
+    letter-spacing: 0;
 }
 
 a {
